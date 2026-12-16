@@ -1,0 +1,20 @@
+{
+  "comment": "Add this block to claude_desktop_config.json (Settings > Developer > Edit Config) or to a Claude Code .mcp.json. Use ONE of the two server entries. After `pip install -e .` the console-script form is simplest.",
+  "mcpServers": {
+    "deepneo": {
+      "command": "deepneo-mcp",
+      "env": {
+        "DEEPNEO_MODEL_VERSION": "v42"
+      }
+    },
+    "deepneo-from-source": {
+      "command": "python",
+      "args": ["-m", "deepneo_mcp"],
+      "cwd": "E:/AUT/thesis/deepneo-mcp",
+      "env": {
+        "DEEPNEO_MODEL_VERSION": "v42",
+        "DEEPNEO_BASE_URL": "https://deepneo.kevinwanglab.org"
+      }
+    }
+  }
+}
