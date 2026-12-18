@@ -2,6 +2,8 @@
 
 Talk to a real protein language model from inside Claude.
 
+![DeepNeo-CL MCP server demo — scan a protein and rank neoantigen candidates; the known influenza epitope GILGFVFTL surfaces as the #1 hit](docs/demo.gif)
+
 This is a [Model Context Protocol](https://modelcontextprotocol.io) server that
 wraps **[DeepNeo-CL](https://deepneo.kevinwanglab.org/v42/)** — a LoRA-adapted
 ESM2 protein language model for **MHC-I peptide binding & presentation
